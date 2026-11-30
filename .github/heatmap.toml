@@ -40,8 +40,4 @@ less = "-"
 more = "+"
 
 [animation]
-type = "pop"
-order = "diagonal"
-loop = true
-loop_pause = 1
-animate_text = true
+type = "none"
