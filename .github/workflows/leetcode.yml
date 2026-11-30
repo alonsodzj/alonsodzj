@@ -5,7 +5,7 @@ on:
     - cron: "17 23 * * *"
   workflow_dispatch:
   push:
-    paths: ["heatmap.toml", ".github/workflows/leetcode.yml"]
+    paths: [".github/heatmap.toml", ".github/workflows/leetcode.yml"]
 
 permissions:
   contents: write
@@ -25,8 +25,9 @@ jobs:
           ref: ${{ github.ref_name }}
       - uses: alonsodzj/leetcode-heatmap@v1
         with:
-          config: heatmap.toml
-      - run: mkdir -p _site && cp leetcode-heatmap.svg leetcode-heatmap.html _site/ && cp leetcode-heatmap.html _site/index.html
+          config: .github/heatmap.toml
+          outdir: assets/heatmap
+      - run: mkdir -p _site && cp assets/heatmap/leetcode-heatmap.svg assets/heatmap/leetcode-heatmap.html _site/ && cp assets/heatmap/leetcode-heatmap.html _site/index.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
