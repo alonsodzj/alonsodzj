@@ -3,8 +3,8 @@
 ## HPC - Computer Vision - Embedded Systems - Data Analysis - Software Architecture
 
 
-> **Computer Science Engineer, HPC, Data Analysis, Embedded Systems, Cybersecurity.** Expert in parallel architectures and high-performance, sustainable software development within Agile environments.
-> *Expertise in agile workflows and performance-oriented software optimization.*
+> Building **fast, efficient software**, from GPU kernels to embedded devices.\
+> Focused on parallel computing, performance optimization and cybersecurity, working in agile teams.
 
 <p align="left">
   <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" height="72" align="center" alt="Python">
