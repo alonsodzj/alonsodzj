@@ -7,7 +7,7 @@
 > *Expertise in agile workflows and performance-oriented software optimization.*
 
 <p align="left">
-  <img src="assets/icons/python.svg" height="72" align="center" alt="Python">
+  <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" height="72" align="center" alt="Python">
   &nbsp;&nbsp;
   <img src="assets/icons/cpp.svg" height="72" align="center" alt="C++">
   &nbsp;&nbsp;
