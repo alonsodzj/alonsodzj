@@ -1,4 +1,4 @@
-# Alonso Díaz, Computer Science Engineer. 
+# Alonso Díaz, Computer Science/Software Engineer. 
 
 ### HPC - Cloud Computing - Computer Vision - Embedded Systems - Cybersecurity
 
