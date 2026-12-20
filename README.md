@@ -2,10 +2,6 @@
 
 ## HPC - Cloud Computing - Computer Vision - Embedded Systems - Cybersecurity
 
-
-> Building **fast, efficient software**, from GPU kernels to embedded devices.\
-> Focused on parallel computing, performance optimization and cybersecurity, working in agile teams.
-
 <p align="left">
   <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original.svg" height="72" align="center" alt="Python">
   &nbsp;&nbsp;
