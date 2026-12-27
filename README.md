@@ -19,10 +19,6 @@
 
 ### LeetCode Badges
 
-<a href="https://leetcode.com/u/alonsodzj/"><img src="assets/heatmap/leetcode-heatmap.svg" width="100%" alt="LeetCode"></a>
-<p align="left">
-  <a href="https://leetcode.com/u/alonsodzj/"><img src="assets/badges/5026.gif" height="80" alt="LeetCode 50 Days Badge 2026"></a>
+<a href="https://leetcode.com/u/alonsodzj/"><img src="assets/badges/5026.gif" height="80" alt="LeetCode 50 Days Badge 2026"></a>
   &nbsp;
-  <a href="https://leetcode.com/u/alonsodzj/"><img src="assets/badges/11NOV26.gif" height="80" alt="LeetCode 11 Nov Badge"></a>
-</p>
-<br clear="right">
+<a href="https://leetcode.com/u/alonsodzj/"><img src="assets/badges/11NOV26.gif" height="80" alt="LeetCode 11 Nov Badge"></a>
